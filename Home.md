@@ -1,2 +1,4 @@
 Welcome to the ilab wiki!  
 [Осень 2018](https://docs.google.com/spreadsheets/d/1IqAfZ5txESjujet_vZxfF7LFYYTwHzViZtDbmvcYTf4/edit#gid=0)
+
+[Семинар 31.10.18](https://github.com/rafdp/ilab/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B8-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B)
